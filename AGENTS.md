@@ -3,8 +3,10 @@
 
 
 ## What it is
+- A sample bookstore app (Go back end, Next.js front end) built as a demonstration of building quickly in Go. [README About (agent research 2026-11-04)]
+- Business: learning [README About (agent research 2026-11-04)]
+- Status: inactive since 2024-12 [README About (agent research 2026-11-04)]
 - This is a highlight showing how powerful and fast you can build in GO [GitHub description]
-- The README opens: "A simple bookstore application built with a **Go** backend (REST API) and a **Next.js** frontend." [README.md]
 
 ## Where it runs
 - Repo: [THE-AI-REAL-ESTATE-INVESTOR/Go-Book-Store-App](https://github.com/THE-AI-REAL-ESTATE-INVESTOR/Go-Book-Store-App) [git]
@@ -14,7 +16,6 @@
 - Files present: `README.md` [repo files on GitHub]
 
 ## Unknown (no source has it yet)
-- which business it belongs to
 - where it runs, if anywhere (no Hetzner container, no deploy recorded on GitHub, no homepage)
 - how to run and test it (no package.json scripts)
 - owner seat (agent-eos has no repo or system link)
